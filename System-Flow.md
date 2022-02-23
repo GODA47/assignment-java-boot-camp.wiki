@@ -28,5 +28,5 @@ Price | 9,900.00
 
 7. Pressing **`Confirm`** shows saved payment method 
 
-8. Pressing **`Confirm`** completes the transaction process and shows the PaySlip of the purchase
+8. Pressing **`Use Saved Payment Method`** completes the transaction process and shows the PaySlip of the purchase
 
