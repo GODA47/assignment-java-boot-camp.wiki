@@ -1,7 +1,7 @@
 This page shows the flow of user action and the system's responses.
 
-1. Login with username: `**GODA**` password: `**1234**`
-2. Searching for products with keyword: `**Adidas**` shows 4 results
+1. Login with username: **`GODA`** password: **`1234`**
+2. Searching for products with keyword: **`Adidas`** shows 4 results
 
 | Product Name |     Price     |
 | --- | ------------- |
@@ -10,7 +10,7 @@ This page shows the flow of user action and the system's responses.
 | Adidas NMD R1 PK Japan Triple Black       | 12,900.00 |
 | Adidas NMD R1 Color Core Black/Icey Blue  | 7,990.00  |
 
-3. Selecting `**Adidas NMD R1 Primeknit Core Black**` shows product details as follow
+3. Selecting **`Adidas NMD R1 Primeknit Core Black`** shows product details as follow
 
 | Field | Value |
 | --- | --- |
@@ -20,13 +20,13 @@ This page shows the flow of user action and the system's responses.
 | Color | Core Black 
 Price | 9,900.00
 
-4. Select `**Add 2 to Cart**`
+4. Select **`Add 2 to Cart`**
 
-5. Pressing `**Show Shopping Cart**`shows summary and total price of items in the shopping cart
+5. Pressing **`Show Shopping Cart`** shows summary and total price of items in the shopping cart
 
 6. Pressing **`Check Out`** shows saved shipping address for the user to confirm
 
-7. Pressing `**Confirm**` shows saved payment method 
+7. Pressing **`Confirm`** shows saved payment method 
 
-8. Pressing `**Confirm**` completes the transaction process and shows the PaySlip of the purchase
+8. Pressing **`Confirm`** completes the transaction process and shows the PaySlip of the purchase
 
