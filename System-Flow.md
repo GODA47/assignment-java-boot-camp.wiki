@@ -22,7 +22,7 @@ Price | 9,900.00
 
 4. Select `**Add 2 to Cart**`
 
-5. Pressing `**Check Shopping Cart**`shows summary and total price of items in the shopping cart
+5. Pressing `**Show Shopping Cart**`shows summary and total price of items in the shopping cart
 
 6. Pressing **`Check Out`** shows saved shipping address for the user to confirm
 
