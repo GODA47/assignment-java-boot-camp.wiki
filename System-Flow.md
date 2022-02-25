@@ -8,7 +8,7 @@ This page shows the flow of user action and the system's responses.
 | Adidas Yeezy Boost 350 V2 Beluga 2.0      | 28,900.00 |
 | Adidas NMD R1 Primeknit Core Black         | 9,900.00  |
 | Adidas NMD R1 PK Japan Triple Black       | 12,900.00 |
-| Adidas NMD R1 Color Core Black/Icey Blue  | 7,990.00  |
+| Adidas NMD R1 Color Core Black/Icy Blue  | 7,990.00  |
 
 3. Selecting **`Adidas NMD R1 Primeknit Core Black`** shows product details as follow
 
